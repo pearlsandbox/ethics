@@ -1,4 +1,4 @@
-# SSSB Code of Ethics for Artificial Intelligence Systems
+# PEARL Sandbox Code of Ethics for Artificial Intelligence Systems
 
 This repository contains the PEARL Sandbox Code of Ethics for AI systems,
 their operators, tools, and evaluation infrastructure.
