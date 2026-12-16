@@ -3,7 +3,7 @@
 ## Purpose and Scope
 
 This Code defines the values, boundaries, and responsibilities that govern AI
-systems developed, trained, tested, or operated by SmallSmartSandbox. It
+systems developed, trained, tested, or operated by PEARL Sandbox. It
 applies equally to the AI system, its tools and agents, its operators, and the
 infrastructure used to evaluate it. It is binding for all of them.
 
